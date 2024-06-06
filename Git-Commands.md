@@ -17,6 +17,13 @@ Após atualizar os arquivos no PC você faz:
 1. git push origin  main -> para mandar os arquivos para o github
 
 
+## Criação de uma Branch
+Antes de fazer as modificações, você precisa criar a branch.
+1. git checkout -b "nova-bramch"
+Agora, pode atualizar os arquivos no editor.
+
+
+
 ### Principais Conceitos do Git
 * Repositório (Repository): Um repositório Git é um local onde o histórico completo de um projeto é armazenado. Pode ser local (no seu computador) ou remoto (hospedado em serviços como GitHub).
 * Commit: Um commit é uma "fotografia" do estado atual do projeto. Ele registra as mudanças feitas nos arquivos e é identificado por um hash SHA-1 exclusivo.
