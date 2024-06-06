@@ -19,8 +19,11 @@ Após atualizar os arquivos no PC você faz:
 
 ## Criação de uma Branch
 Antes de fazer as modificações, você precisa criar a branch.
-1. git checkout -b "nova-bramch"
+1. git checkout -b "nova-branch" -> vai ser aberto a nova branch criada.
 Agora, pode atualizar os arquivos no editor.
+1. git add . -> para adicionar todos ao staging
+1. git commit -m "nome da mudança" -> para colocar no repositório local
+1. git push origin  **nova-branch**-> para mandar os arquivos para a nova branch
 
 
 
