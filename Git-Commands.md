@@ -17,7 +17,7 @@ Após atualizar os arquivos no PC você faz:
 1. git push origin  main -> para mandar os arquivos para o github
 
 
-## Criação de uma Branch
+## Criação de uma Branch para trabalhar em alguma outra coisa
 Antes de fazer as modificações, você precisa criar a branch.
 1. git checkout -b "nova-branch" -> vai ser aberto a nova branch criada.
 Agora, pode atualizar os arquivos no editor.
@@ -25,6 +25,12 @@ Agora, pode atualizar os arquivos no editor.
 1. git commit -m "nome da mudança" -> para colocar no repositório local
 1. git push origin  **nova-branch**-> para mandar os arquivos para a nova branch
 
+
+## Fazer Merge de uma Branch para outra
+Acessa a main
+1. git checkout main
+1. git merge nova-branch
+1. git push origin main
 
 
 ### Principais Conceitos do Git
