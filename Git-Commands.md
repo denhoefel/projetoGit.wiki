@@ -32,6 +32,10 @@ Acessa a main
 1. git merge nova-branch
 1. git push origin main
 
+### Pegar código do Github e mandar para PC
+1. Vá na pagina do repositório e encontre o link dele no botão "Código"
+1. Crie uma pasta no PC e acesse pelo Git Bash
+1. Comando git clone + URL
 
 ### Principais Conceitos do Git
 * Repositório (Repository): Um repositório Git é um local onde o histórico completo de um projeto é armazenado. Pode ser local (no seu computador) ou remoto (hospedado em serviços como GitHub).
